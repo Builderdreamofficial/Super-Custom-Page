@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super Custom Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel controls">
+        <h1>Super Custom Page</h1>
+        <p>Sign in with Google, then customize your page.</p>
+
+        <div class="auth-row">
+          <button id="signInBtn">Sign in with Google</button>
+          <button id="signOutBtn" class="ghost" disabled>Sign out</button>
+        </div>
+        <p id="authState">Not signed in</p>
+
+        <form id="profileForm">
+          <label>
+            Page title
+            <input id="title" type="text" placeholder="Builder Dream" maxlength="60" />
+          </label>
+
+          <label>
+            Bio
+            <textarea id="bio" rows="3" placeholder="Your short intro"></textarea>
+          </label>
+
+          <label>
+            Accent color
+            <input id="accent" type="color" value="#7c4dff" />
+          </label>
+
+          <label>
+            Background color 1
+            <input id="bg1" type="color" value="#0f172a" />
+          </label>
+
+          <label>
+            Background color 2
+            <input id="bg2" type="color" value="#1e293b" />
+          </label>
+
+          <label>
+            Music URL (mp3/ogg)
+            <input id="musicUrl" type="url" placeholder="https://.../track.mp3" />
+          </label>
+
+          <div class="row">
+            <button type="submit">Save page</button>
+            <button id="loadMusic" type="button" class="ghost">Load music</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel preview" id="preview">
+        <canvas id="visualizer"></canvas>
+        <div class="card">
+          <h2 id="previewTitle">Your Title</h2>
+          <p id="previewBio">Your bio appears here.</p>
+          <audio id="player" controls crossorigin="anonymous"></audio>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
+    <script src="firebase.config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
