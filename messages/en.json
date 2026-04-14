@@ -1,0 +1,89 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "logout": "Logout",
+    "save": "Save page",
+    "saving": "Saving...",
+    "preview": "Preview",
+    "language": "Language"
+  },
+  "landing": {
+    "eyebrow": "Direct-link profile platform",
+    "title": "Build your own private profile page your way.",
+    "description": "Super-Custom-Page lets you create direct-link pages with custom backgrounds, music, view counts, and a locked owner dashboard.",
+    "primaryCta": "Open dashboard",
+    "secondaryCta": "Create account",
+    "featureAuth": "Email and password accounts with secure sessions",
+    "featureProfile": "Root profile links like /yourname with image backgrounds",
+    "featureMusic": "View counter, autoplay music, and audio-reactive visuals",
+    "featureTheme": "Solid, gradient, or image-based page styling"
+  },
+  "login": {
+    "title": "Sign in to Super-Custom-Page",
+    "description": "Create your own account, manage your page from a private dashboard, and publish it through a direct link only."
+  },
+  "auth": {
+    "loginTab": "Login",
+    "signupTab": "Sign up",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "working": "Working...",
+    "loginCta": "Login to dashboard",
+    "signupCta": "Create account",
+    "loginHint": "Use your own email and password. No popup, no external provider.",
+    "signupHint": "Creating an account also creates your private editor panel automatically."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Only you can edit this page. Everyone else just gets the direct link.",
+    "username": "Username",
+    "usernameHelp": "3-24 chars. Lowercase letters, numbers, dots, hyphens, and underscores.",
+    "usernameAvailable": "Username is available.",
+    "usernameTaken": "That username is already taken.",
+    "usernameReserved": "That username is reserved.",
+    "usernameChecking": "Checking username...",
+    "description": "Description",
+    "descriptionPlaceholder": "Describe yourself, your projects, or what people should know when they land here.",
+    "avatar": "Avatar",
+    "avatarUploading": "Uploading avatar...",
+    "avatarCta": "Upload avatar",
+    "music": "Background music",
+    "musicUploading": "Uploading music...",
+    "musicCta": "Upload music",
+    "themeMode": "Background style",
+    "themeValue": "Color or gradient CSS",
+    "overlay": "Image overlay",
+    "backgroundImage": "Background image",
+    "backgroundUploading": "Uploading background...",
+    "backgroundCta": "Upload background image",
+    "accent": "Accent color",
+    "links": "Links",
+    "addLink": "Add link",
+    "remove": "Remove",
+    "titleField": "Title",
+    "urlField": "URL",
+    "publicPage": "Public page",
+    "copyHint": "Your direct link works as soon as your username is saved.",
+    "solid": "Solid",
+    "gradient": "Gradient",
+    "image": "Image",
+    "saveSuccess": "Page updated.",
+    "saveError": "We could not save your page.",
+    "authSync": "Your browser auth is still restoring. Uploads unlock as soon as Firebase Auth is ready.",
+    "missingUsername": "Choose a username to publish your direct-link page.",
+    "locale": "Default language"
+  },
+  "profile": {
+    "listen": "Tap to start audio",
+    "nowPlaying": "Now playing",
+    "links": "Links",
+    "backHome": "Back home"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundDescription": "This direct-link page does not exist yet."
+  }
+}

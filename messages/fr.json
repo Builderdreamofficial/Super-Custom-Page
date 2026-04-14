@@ -1,0 +1,89 @@
+{
+  "common": {
+    "dashboard": "Tableau de bord",
+    "login": "Connexion",
+    "logout": "Deconnexion",
+    "save": "Enregistrer la page",
+    "saving": "Enregistrement...",
+    "preview": "Apercu",
+    "language": "Langue"
+  },
+  "landing": {
+    "eyebrow": "Plateforme de page a lien direct",
+    "title": "Cree ta page de profil privee a ta facon.",
+    "description": "Super-Custom-Page te permet de creer des pages en lien direct avec fonds personnalises, musique, compteur de vues et tableau prive.",
+    "primaryCta": "Ouvrir le tableau de bord",
+    "secondaryCta": "Creer un compte",
+    "featureAuth": "Comptes email + mot de passe avec sessions securisees",
+    "featureProfile": "Liens racine comme /tonnom avec fonds image",
+    "featureMusic": "Compteur de vues, musique auto et visuels reactifs",
+    "featureTheme": "Styles unis, gradients ou images"
+  },
+  "login": {
+    "title": "Connexion a Super-Custom-Page",
+    "description": "Cree ton propre compte, gere ta page depuis un tableau prive et publie-la uniquement via un lien direct."
+  },
+  "auth": {
+    "loginTab": "Connexion",
+    "signupTab": "Inscription",
+    "username": "Nom d'utilisateur",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "working": "Traitement...",
+    "loginCta": "Entrer dans le tableau",
+    "signupCta": "Creer le compte",
+    "loginHint": "Utilise ton email et ton mot de passe. Pas de popup, pas de fournisseur externe.",
+    "signupHint": "La creation du compte cree aussi automatiquement ton panneau prive."
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Toi seul peux modifier cette page. Tout le monde d'autre n'a que le lien direct.",
+    "username": "Nom d'utilisateur",
+    "usernameHelp": "3-24 caracteres. Lettres minuscules, chiffres, points, tirets et underscores.",
+    "usernameAvailable": "Nom disponible.",
+    "usernameTaken": "Ce nom est deja pris.",
+    "usernameReserved": "Ce nom est reserve.",
+    "usernameChecking": "Verification du nom...",
+    "description": "Description",
+    "descriptionPlaceholder": "Decris-toi, tes projets ou ce que les gens doivent savoir en arrivant ici.",
+    "avatar": "Avatar",
+    "avatarUploading": "Envoi de l'avatar...",
+    "avatarCta": "Envoyer l'avatar",
+    "music": "Musique de fond",
+    "musicUploading": "Envoi de la musique...",
+    "musicCta": "Envoyer la musique",
+    "themeMode": "Style d'arriere-plan",
+    "themeValue": "Couleur ou gradient CSS",
+    "overlay": "Superposition d'image",
+    "backgroundImage": "Image de fond",
+    "backgroundUploading": "Envoi du fond...",
+    "backgroundCta": "Envoyer une image de fond",
+    "accent": "Couleur d'accent",
+    "links": "Liens",
+    "addLink": "Ajouter un lien",
+    "remove": "Supprimer",
+    "titleField": "Titre",
+    "urlField": "URL",
+    "publicPage": "Page publique",
+    "copyHint": "Le lien direct marche des que ton nom est enregistre.",
+    "solid": "Uni",
+    "gradient": "Gradient",
+    "image": "Image",
+    "saveSuccess": "Page mise a jour.",
+    "saveError": "Impossible d'enregistrer ta page.",
+    "authSync": "L'auth navigateur se restaure encore. Les envois seront dispo quand Firebase Auth est pret.",
+    "missingUsername": "Choisis un nom pour publier ta page en lien direct.",
+    "locale": "Langue par defaut"
+  },
+  "profile": {
+    "listen": "Touchez pour lancer l'audio",
+    "nowPlaying": "Lecture en cours",
+    "links": "Liens",
+    "backHome": "Retour accueil"
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "notFoundDescription": "Cette page en lien direct n'existe pas encore."
+  }
+}
